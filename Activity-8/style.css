@@ -1,0 +1,68 @@
+body{
+    margin: 1.5%;
+    background-color: rgb(39, 28, 28);
+}
+
+.user{
+    background-color: rgb(100, 31, 31);
+    width: 8%;
+    height: 3.1%;
+    text-align: center;
+    border-radius: 10px;
+    margin-left: 78%;
+    position:absolute;
+    top:43px;
+    align-items: center;
+    justify-content:center ;
+    display: flex;
+}
+
+.user a{
+    color: aliceblue;
+    text-decoration: none;
+}
+
+.user a:hover{ color: rgb(243, 196, 185) ;}
+.navigation ul{
+    background-color: rgb(100, 31, 31);
+    width: 10%;
+    padding: 5px;
+    text-align: center;
+    border-radius: 10px;
+    float: right;
+    margin-bottom: 0.5%;
+   
+}
+
+.navigation ul a{
+    text-decoration: none;
+    color: aliceblue ;
+    justify-content: space-between;
+    margin-right: 5px
+}
+
+.navigation ul a:hover {
+    color: rgb(243, 196, 185);
+    width: 50px;
+
+}
+
+.Container{
+    width: 90%;
+    margin:30px auto;
+    padding:20px;
+    border:2px;
+    background-color: rgb(32, 23, 23);
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1{background-color:   rgb(43, 33, 33); width: 72%; height: 50px; padding-top: 0.5%; padding-bottom: 1%;  color:aliceblue; border-radius: 5px; font-size: 50px;}
+
+.videoContainer{ width: 70%; height: auto; padding: 15px; border: 1px; background-color: rgb(97, 43, 43); border-radius:10px;}
+.videoContainer video { width: 100%;  text-align: center;  }
+
+.videoContainer h1,h2 { text-align: center;}
